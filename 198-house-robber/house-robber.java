@@ -4,7 +4,8 @@ class Solution {
     public int rob(int[] nums) {
         if(nums.length == 1) return nums[0];
         int n = nums.length;
-        int rob1 = 0, rob2 = 0;
+        int rob1 = 0; // rob this house and i-2
+        int rob2 = 0; // rob adjacent house and not rob this one
         
         for(int i = 0; i < n; i++){
             //rob curr or skip
